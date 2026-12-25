@@ -1,0 +1,61 @@
+# Content Radar
+
+> Daily-updated directory of 1379 plugins and skills across Google Antigravity, Claude Code, and OpenAI Codex for video and audio creators, ranked by production pipeline stage.
+
+Full catalog reference: https://content.swiftwf.com/llms-full.txt
+Sitemap: https://content.swiftwf.com/sitemap-index.xml
+
+## Browse by Coding Agent
+
+- [Compare All Agents](https://content.swiftwf.com/agents/): Overview of supported coding agents and install conventions.
+- [Antigravity](https://content.swiftwf.com/agent/antigravity/): 145 tools (6 plugins, 139 skills). Video and audio plugins and skills for Google Antigravity.
+- [Claude Code](https://content.swiftwf.com/agent/claude/): 1001 tools (65 plugins, 936 skills). Video and audio plugins and skills for Claude Code.
+- [Codex](https://content.swiftwf.com/agent/codex/): 556 tools (43 plugins, 513 skills). Video and audio plugins and skills for OpenAI Codex.
+
+## Browse by Production Stage
+
+- [Story & Script](https://content.swiftwf.com/stage/story-script/): 358 tools. Hooks, beat sheets, cliffhangers and dialogue that keep viewers watching.
+- [Pacing & Edit](https://content.swiftwf.com/stage/pacing-edit/): 643 tools. Cut timing, shot variety and transitions, including ffmpeg and Remotion.
+- [Voice & Emotion](https://content.swiftwf.com/stage/voice-emotion/): 274 tools. Text to speech, voice acting, lip-sync and dubbing.
+- [Music & SFX](https://content.swiftwf.com/stage/music-sfx/): 280 tools. Score, stings, sound effects and mixing.
+- [Review & QC](https://content.swiftwf.com/stage/review-qc/): 106 tools. Continuity checks and clip scoring, so review takes less of your time.
+- [Visual Generation](https://content.swiftwf.com/stage/visual-generation/): 493 tools. Video and image generation, character consistency and storyboards.
+- [Captions & Publish](https://content.swiftwf.com/stage/captions-publish/): 380 tools. Subtitles, thumbnails, platform formats and scheduling.
+- [Other video/audio](https://content.swiftwf.com/stage/other/): 188 tools. Related to video or audio, but outside the stages above.
+
+## News
+
+- [AI Video News](https://content.swiftwf.com/news/): Top stories about AI video, voice, and film tools from the last 7 days.
+
+## Top 30 Ranked Tools
+
+- [archify](https://content.swiftwf.com/tool/tt-a1i/archify/archify/) (skill, ★ 100702): Turns ideas and repos into interactive HTML diagrams; can export story walkthroughs as 1080p video.
+- [hyperframes](https://content.swiftwf.com/tool/heygen-com/hyperframes/hyperframes/) (plugin, ★ 91063): Writes HTML and GSAP compositions, then renders MP4 with captions, voiceovers and audio-reactive visuals.
+- [remotion-best-practices](https://content.swiftwf.com/tool/remotion-dev/remotion/remotion-best-practices/) (skill, ★ 76015): Router skill linking Remotion guides for creating videos, markup, elements, maps and multimedia trimming.
+- [timeline-layout-reveal](https://content.swiftwf.com/tool/remotion-dev/remotion/timeline-layout-reveal/) (skill, ★ 76015): Captures matched 2x Remotion Studio timeline screenshots and builds a before/after crop reveal video.
+- [byted-mediakit-audiogen](https://content.swiftwf.com/tool/yikart/AiToEarn/byted-mediakit-audiogen/) (skill, ★ 28769): Generates speech, narration, character dialogue, sound effects and ambience via Seed Audio through MediaKit MCP.
+- [video-shotcraft](https://content.swiftwf.com/tool/Vincentwei1021/video-shotcraft/video-shotcraft/) (plugin, ★ 22923): Builds cinematic product promo videos in Remotion from shot recipes, beat-synced cuts, SFX and frame checks.
+- [brag](https://content.swiftwf.com/tool/latent-spaces/brag/brag/) (plugin, ★ 22688): Turns a project into a short launch video with generated music, motion and share copy via Hyperframes.
+- [lemo-opuscar](https://content.swiftwf.com/tool/lemomo-ai/lemo-opuscar/lemo-opuscar/) (skill, ★ 21709): Makes short films in 99 selectable styles entirely in code from a user story, including Blender-rendered pieces.
+- [social-auto-upload](https://content.swiftwf.com/tool/dreammis/social-auto-upload/social-auto-upload/) (skill, ★ 17021): CLI and agent skill to publish videos and posts to Chinese platforms like Douyin, Bilibili, Kuaishou and Xiaohongshu.
+- [openmotion](https://content.swiftwf.com/tool/nexu-io/openmotion/openmotion/) (skill, ★ 16809): Open-source agentic video studio: recreates reference videos from HTML-coded shots, edits timing, and renders MP4.
+- [OpenCreator](https://content.swiftwf.com/tool/krillinai/OpenCreator/opencreator/) (skill, ★ 14558): Open-source local AI workspace with Skills for scripts, video and image generation, voice, translation and editing.
+- [rea-video](https://content.swiftwf.com/tool/JuneYaooo/rea-video/rea-video/) (plugin, ★ 13773): Reverse-engineers videos shot by shot, identifying how each was filmed or generated, and outputs a remake plan.
+- [ffmpeg-skill](https://content.swiftwf.com/tool/kajisho5/ffmpeg-skill/ffmpeg-skill/) (plugin, ★ 11647): Local FFmpeg skill for coding agents: cut, captions, reframe, loudness normalization and platform exports, no cloud.
+- [openshorts](https://content.swiftwf.com/tool/mutonby/openshorts/openshorts/) (skill, ★ 9961): Open-source OpusClip alternative that clips long videos into 9:16 Shorts with captions, face tracking and auto-posting.
+- [oh-story](https://content.swiftwf.com/tool/zenstory-ai/oh-story-claudecode/oh-story/) (plugin, ★ 8969): Chinese web-novel writing skill pack: trend scanning, hooks, outlines, foreshadowing tracking. Text-focused, not video.
+- [stickman-video-director](https://content.swiftwf.com/tool/kaomei/stickman-video-director/stickman-video-director/) (skill, ★ 8588): Turns a message into a finished stickman video with script, voiceover, captions and sound across 16 styles.
+- [social-media-research-skills](https://content.swiftwf.com/tool/ScrapeCreators/social-media-research-skills/social-media-research-skills/) (plugin, ★ 8104): Agent skills for social research: outlier posts, video transcripts, comments and competitor analysis across platforms.
+- [gpt-image](https://content.swiftwf.com/tool/wuyoscar/GPT-Image2-Skill/gpt-image/) (plugin, ★ 6205): GPT Image prompt gallery and CLI for generating and editing stills, plus local sprite animation.
+- [agent-sprite-forge](https://content.swiftwf.com/tool/0x0funky/agent-sprite-forge/agent-sprite-forge/) (plugin, ★ 6020): Game sprite pipeline: image-to-video clips per action, keyed, looped and exported. Game-focused, not story video.
+- [raea](https://content.swiftwf.com/tool/shinyobjectz/raea/raea/) (skill, ★ 5308): Renders AI-written React/TypeScript into video and motion graphics on your own GPU, with a hand-editable timeline.
+- [drama-skills](https://content.swiftwf.com/tool/zenstory-ai/drama-skills/drama-skills/) (skill, ★ 5097): 12 Agent Skills for AI micro-drama: episode script, storyboards, image and video prompts, generation and editing.
+- [onetake](https://content.swiftwf.com/tool/feitangyuan/onetake/onetake/) (skill, ★ 4516): Makes 10-60s product and skill motion videos with kinetic type, screen UI, voice-over, subtitles and synth SFX.
+- [scenario-storyboards](https://content.swiftwf.com/tool/scenario-labs/skills/scenario-storyboards/) (skill, ★ 4049): Skill for storyboards, comic pages and shot lists that keep characters consistent across Scenario image panels.
+- [skills](https://content.swiftwf.com/tool/scenario-labs/skills/skills/) (skill, ★ 4049): Agent skills driving the Scenario MCP for image, video, audio and 3D asset generation, plus DCC tool skills.
+- [motion-design-skill](https://content.swiftwf.com/tool/LottieFiles/motion-design-skill/motion-design-skill/) (skill, ★ 3771): Motion design principles for agents covering timing, easing and choreography across CSS, GSAP and Lottie.
+- [OpenChatCut](https://content.swiftwf.com/tool/0xsline/OpenChatCut/openchatcut/) (skill, ★ 3360): Open-source agent-native local AI video editor with multitrack timeline, MCP access and editable exports.
+- [huashu-motion](https://content.swiftwf.com/tool/alchaincyf/huashu-motion/huashu-motion/) (skill, ★ 3246): Agent makes product promo animations and scores its own music, then takes on-frame click feedback for edits.
+- [lanshu-create-ai-presenter-video](https://content.swiftwf.com/tool/cclank/lanshu-create-ai-presenter-video/lanshu-create-ai-presenter-video/) (skill, ★ 3085): Turns a script into a publish-ready explainer video with an AI presenter or styled animation, narration and captions.
+- [native-subtitle-quote-image](https://content.swiftwf.com/tool/chengyi-ai/native-subtitle-quote-image/native-subtitle-quote-image/) (skill, ★ 3011): Builds long images from video frames with native or scripted subtitles, using frame selection and QC.
+- [blender-agent-skills](https://content.swiftwf.com/tool/EL4CTEO/blender-skills/blender-agent-skills/) (plugin, ★ 2970): Blender 3D workflows for agents covering modeling, rigging, animation, rendering and video output.
